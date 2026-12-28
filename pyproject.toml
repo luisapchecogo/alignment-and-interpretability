@@ -1,0 +1,13 @@
+[project]
+name = "alignment-and-interpretability"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "pytest", "ruff"]
